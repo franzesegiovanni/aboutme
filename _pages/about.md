@@ -10,9 +10,8 @@ redirect_from:
 <!-- If you want the root to effectively show CV only, optionally uncomment the meta refresh below -->
 <!-- <meta http-equiv="refresh" content="0; url=/cv/"> -->
  
-I am a Senior Researcher in Robotics @ Technology Innovation Institute in Abu Dhabi. I have six years of experience in Robotics and Machine Learning, with a focus on robot manipulation, learning from human demonstration, and Bayesian machine learning. I am passionate about bringing robots into our daily lives, enabling them to learn from and collaborate with humans
-in industrial, warehouse, and service settings. My main research focused on control and learning strategies for safe
-and efficient robot learning, with applications in single‑arm and bimanual manipulation from different perception inputs, i.e. proprioceptive, tactile, RGB, keypoint and pointclouds. I promote manipulation strategies that can be fully learned from human demonstrations and corrections. And I demonstrated the effectiveness of this interactive learning approach by successfully tackling and winning various robot competitions. I have led multidisciplinary projects on robot dressing, assembly and disassembly tasks, surface polishing, and warehouse automation. I foster knowledge‑sharing among my collaborators, thriving in an environment of healthy competition. I am a strong proponent of developing and validating solutions on real robotic hardware.
+I am a Lead Researcher in Robotics @ Technology Innovation Institute in Abu Dhabi. I have 7 years of experience in Robotics and Machine Learning, with a focus on robot manipulation, learning from human demonstration and corrections. I am passionate about bringing robots into our daily lives, enabling them to learn from and collaborate with humans in industrial, warehouse, and service settings. My main research focused on control and learning strategies for safe and efficient robot learning, with applications in single‑arm and bimanual manipulation from different perception inputs, i.e. proprioceptive, tactile, RGB, keypoint and pointclouds. I promote manipulation strategies that can be fully learned from human demonstrations and corrections. And I demonstrated the effectiveness of this interactive learning approach by successfully tackling and winning various robot competitions. My research and techincal contributions focus on data definition, 
+ I have led multidisciplinary projects on robot dressing, assembly and disassembly tasks, surface polishing, warehouse automation, such as pick and place machines, and open world humanoid navigation, focusing on door opening and interactions with elevators. I foster knowledge‑sharing among my collaborators, thriving in an environment of healthy competition. I am a strong proponent of developing and validating solutions on real robotic hardware. 
 
 {% include social-bundle.html %}
 
@@ -23,6 +22,7 @@ and efficient robot learning, with applications in single‑arm and bimanual man
 <div id="journey-legend-mini" class="journey-legend journey-legend-mini"></div>
 
 ## News
+- **1/2/2026** 🤖 I became the Lead Researcher on robot manipulation of the Humanoid lab of Technology Innovation Institute. 
 - **1/3/2025** 🦾 I joined the Humanoid Lab of Technology Innovation Institute as a Senior Researcher on robot manipulation.
 - **4/11/2024** 🎓 I succesfully defended my PhD thesis "Uncertainty-aware Interactive Imitation Learning for Robot Manipulation" at TU Delft!
 - **17/10/2024** 🏆 My team won the Eurobin Manipulation Challenge at IROS 2024 in Abu Dhabi.  
